@@ -1,0 +1,66 @@
+[
+  {
+    "id": "saludo_inicial",
+    "categoria": "Presentación",
+    "nombre": "Saludo inicial",
+    "criterio": "El agente saluda al cliente y se presenta correctamente (nombre del agente y de la empresa).",
+    "tipo": "obligatorio",
+    "peso": 10
+  },
+  {
+    "id": "aviso_grabacion",
+    "categoria": "Cumplimiento",
+    "nombre": "Aviso de grabación",
+    "criterio": "El agente informa que la llamada está siendo grabada.",
+    "tipo": "obligatorio",
+    "peso": 15
+  },
+  {
+    "id": "presentacion_producto",
+    "categoria": "Oferta",
+    "nombre": "Presentación del producto y coberturas",
+    "criterio": "El agente explica el producto ofrecido y sus principales coberturas de forma clara.",
+    "tipo": "complementario",
+    "peso": 10
+  },
+  {
+    "id": "cierre_precio",
+    "categoria": "Precio",
+    "nombre": "Cierre con precio",
+    "criterio": "Se menciona el precio del producto y su periodicidad (mensual, etc.) de forma comprensible.",
+    "tipo": "obligatorio",
+    "peso": 15
+  },
+  {
+    "id": "aceptacion_explicita",
+    "categoria": "Consentimiento",
+    "nombre": "Aceptación explícita del cliente",
+    "criterio": "El CLIENTE (no el agente) acepta de forma explícita la contratación del producto luego de escuchar las condiciones y el precio.",
+    "tipo": "obligatorio",
+    "peso": 20
+  },
+  {
+    "id": "numero_tarjeta",
+    "categoria": "Datos de pago",
+    "nombre": "Número de tarjeta",
+    "criterio": "Se solicita el número de tarjeta de crédito y se confirma/repite al cliente. Se considera VÁLIDO cualquier formato razonable: dígito por dígito, en bloques (de a dos, de a cuatro, etc.) o cuando el agente dice los primeros dígitos y el cliente completa el resto.",
+    "tipo": "complementario",
+    "peso": 10
+  },
+  {
+    "id": "claridad_verbal",
+    "categoria": "Comunicación",
+    "nombre": "Claridad verbal",
+    "criterio": "El agente habla con claridad y a un ritmo adecuado, sin atropellar la información clave.",
+    "tipo": "complementario",
+    "peso": 5
+  },
+  {
+    "id": "despedida",
+    "categoria": "Cierre",
+    "nombre": "Despedida",
+    "criterio": "El agente se despide adecuadamente del cliente al finalizar la llamada.",
+    "tipo": "complementario",
+    "peso": 5
+  }
+]

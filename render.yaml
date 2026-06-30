@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: auditor-llamadas
+    runtime: docker
+    plan: free
+    envVars:
+      # La API key se carga como secreto en el panel de Render (sync:false = no se versiona).
+      - key: OPENAI_API_KEY
+        sync: false
+      # Contraseña de acceso opcional. Dejala vacía para app abierta, o poné una clave.
+      - key: APP_PASSWORD
+        sync: false
